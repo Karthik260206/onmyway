@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090594016036",
+    "project_id": "onmyway-c8dfb",
+    "storage_bucket": "onmyway-c8dfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090594016036:android:866388afa0787fce8101b1",
+        "android_client_info": {
+          "package_name": "com.example.onmyway"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3dtLm5zWemnWHNZjpWTzYIP6bCgk_RQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

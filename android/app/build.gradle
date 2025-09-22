@@ -1,0 +1,36 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+android {
+    namespace = "com.example.onmyway"
+    compileSdk 34 // Downgraded to a stable version
+    defaultConfig {
+        applicationId = "com.example.onmyway"
+        minSdkVersion flutter.minSdkVersion
+        targetSdk 34 // Downgraded to a stable version
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+flutter {
+    source = "../.."
+}
+dependencies {
+    implementation "com.google.android.gms:play-services-maps:18.1.0"
+    implementation "com.google.android.gms:play-services-location:21.0.1"
+}
+apply plugin: 'com.google.gms.google-services'
